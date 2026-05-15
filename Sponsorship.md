@@ -29,8 +29,8 @@ We are happy to discuss how funds can be directed to align with your organisatio
 
 | Benefit | Detail |
 |---|---|
-| Participation slots | **2 seats** at the event (guaranteed, no review needed) |
-| Talk in opening session | **10-minute presentation** during Monday's opening session — introduce your organisation's work to the full group |
+| Participation slots | **3 seats** at the event (guaranteed, no review needed) |
+| Talk in opening session | **15–20-minute presentation** during Monday's opening session — introduce your organisation's work to the full group |
 | Promotion video | Featured in the event promotion video on the [MedHackathon Asia website](https://medhackathon.github.io/2026/) |
 | Logo on website | **Prominent placement** on the event website front page |
 | Publication acknowledgement | Named acknowledgement in the post-event report and any resulting publications |
@@ -39,8 +39,8 @@ We are happy to discuss how funds can be directed to align with your organisatio
 
 | Benefit | Detail |
 |---|---|
-| Participation slot | **1 seat** at the event (guaranteed, no review needed) |
-| Talk in opening session | **5-minute presentation** during Monday's opening session |
+| Participation slots | **2 seats** at the event (guaranteed, no review needed) |
+| Talk in opening session | **10-minute presentation** during Monday's opening session |
 | Logo on website | Listed in the sponsors section of the event website |
 | Publication acknowledgement | Named acknowledgement in the post-event report and any resulting publications |
 
