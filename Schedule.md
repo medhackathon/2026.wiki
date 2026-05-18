@@ -11,14 +11,20 @@ Tentative schedule. We will update it as needed.
 - 12:00
   - Venue check-in and lunch
 - 13:00
-  - Opening session (see the opening session timeline below)
-- 19:00
-  - Welcome group dinner (pay your own)
+  - Opening session
+    - Opening remarks from PRECISE
+    - Playback MHA 2025
+    - Guest talk (TBA)
+- 14:00
+  - Sequencing facility tour and welcome dinner (move by charter bus)
+  - 14:30 Depart from the venue
+  - 17:00 Welcome dinner
+  - 19:00 Return to the venue
 
 ### Tuesday
 
 - 9:00
-  - Hackathon introduction
+  - Hackathon introduction and updates from biobanks
 - 12:30
   - Lunch
 - 13:30
@@ -65,22 +71,3 @@ The meeting will take place at D’MARQUEE in Downtown East, Pasir Ris, Singapor
 - **Option A (recommended):** MRT + bus (about 40 minutes from Changi Airport): take the East–West Line to Pasir Ris (EW1), then take bus 354 (or 3, 5, 6, 12, 17, 21, 89, or 358 East Loop) to one of the Downtown East stops.
 - Option B (bonus, limited hours): A free Downtown East shuttle runs between Pasir Ris MRT and the Downtown East Begonia Pick-up Point daily from 11:00 to 22:00 at about 15-minute intervals.
 - Option C (for those arriving late): A taxi or Grab from Changi Airport takes about 15 to 20 minutes.
-
-## Opening session (Tentative)
-
-- 13:00
-  - Opening remarks from PRECISE
-  - Playback of MHA2025
-- 13:30
-  - Community updates
-    - Singapore
-    - Thailand
-    - Japan
-    - (and more countries, TBA)
-- 15:00
-  - Afternoon tea break
-- 15:30
-  - Short talks by participants
-  - Invited talk: Global Alliance for Genomics and Health (GA4GH)
-- 17:30
-  - Closing of the opening session
