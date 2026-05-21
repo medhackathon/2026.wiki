@@ -63,9 +63,9 @@ Tentative schedule. We will update it as needed.
 
 ### Venue
 
-D’MARQUEE at Downtown East, 1 Pasir Ris Close, Singapore 519599
+Begonia Pavilion at Downtown East, 1 Pasir Ris Close, Singapore 519599
 
-The meeting will take place at D’MARQUEE in Downtown East, Pasir Ris, Singapore. The venue is locally hosted by PRECISE (Precision Health Research, Singapore). Attendee check-in will be at the venue reception on Monday, 27 July, from 12:00.
+The meeting will take place at Begonia Pavilion in Downtown East, Pasir Ris, Singapore. The venue is locally hosted by PRECISE (Precision Health Research, Singapore). Attendee check-in will be at the venue reception on Monday, 27 July, from 12:00.
 
 ### Getting there
 - **Option A (recommended):** MRT + bus (about 40 minutes from Changi Airport): take the East–West Line to Pasir Ris (EW1), then take bus 354 (or 3, 5, 6, 12, 17, 21, 89, or 358 East Loop) to one of the Downtown East stops.

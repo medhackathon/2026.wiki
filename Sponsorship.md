@@ -50,7 +50,7 @@ We are happy to discuss how funds can be directed to align with your organisatio
 |---|---|
 | **Event** | MedHackathon Asia 2026 |
 | **Dates** | 27–31 July 2026 (Monday to Friday) |
-| **Venue** | D'MARQUEE at Downtown East, Singapore |
+| **Venue** | Begonia Pavilion at Downtown East, Singapore |
 | **Local host** | PRECISE (Precision Health Research, Singapore) |
 | **Participants** | ~50 (capped by venue) |
 | **Jurisdictions** | Thailand, Japan, Singapore, South Korea, Hong Kong, China, Indonesia, India, Taiwan, Vietnam, Malaysia, Philippines — and expanding |
