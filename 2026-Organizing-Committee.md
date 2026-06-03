@@ -1,5 +1,6 @@
 - Nicolas Bertin (A*STAR, Singapore)
 - Jakris Eu-ahsunthornwattana (Mahidol University, Thailand)
+- Emily Lau Shu Fang  (PRECISE, Singapore)
 - Vasanthan Jayakumar (Kitasato University, Japan)
 - Mayumi Kamada (Kitasato University, Japan)
 - Toshiaki Katayama (Database Center for Life Science, Japan)
