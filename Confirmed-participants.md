@@ -1,23 +1,22 @@
-  - **Tazro Ohta** — Chiba University
-  - **Toshiaki Katayama** — National Institute of Genetics (NIG), Japan
-  - **Yosuke Kawai** — National Institute of Genetics (NIG), Japan
-  - **Vasanthan Jayakumar** — Kitasato University, Japan
-  - **Shuhua Xu** — Fudan University
-  - **Soichi Ogishima** — Tohoku Medical Megabank organization (ToMMo), Tohoku University
-  - **Shoichiro Takahashi** — Trinet Corporation
   - **Ines Irene Atmosukarto** — Indonesia Ministry of Health
-  - **Charlie Lee** — Amazon Web Services (AWS)
+  - **Mohammed Shafiul Mustak Banglapura** — Mangalore University, India
   - **Dawn Chen** — Harvard University/USA, BioVault Project
   - **Jakris Eu-ahsunthornwattana** — Mahidol University / Genomics Thailand, Thailand
-  - **Mohammed Shafiul Mustak Banglapura** — Mangalore University, India
-  - **Francis Altoveros Tablizo** — University of the Philippines - Philippine Genome Center (UP-PGC), Philippines
-  - **Weibin Liu** — HGP2
-  - **Mayumi Kamada** — Kitasato University
-  - **Xiaoxi Liu** — Zhengzhou University
-  - **Yuko Kitano** — BioInformation Technology & Science Co. Ltd., (Bits), Japan
-  - **Seik Soon Khor (Charles)** — SCELSE, NTU
-  - **Piyakrit Wongboonchai** — Genomic Medicine Centre, Department of Medical Sciences, Ministry of Public Health Thailand (GMC DMSC MOPH)
   - **Toyofumi Fujiwara** — National Institute of Genetics (NIG), Japan
+  - **Vasanthan Jayakumar** — Kitasato University, Japan
+  - **Mayumi Kamada** — Kitasato University
+  - **Toshiaki Katayama** — National Institute of Genetics (NIG), Japan
+  - **Yosuke Kawai** — National Institute of Genetics (NIG), Japan
   - **Shuichi Kawashima** — National Institute of Genetics (NIG), Japan
-  - **Felix Vaura** — Department of Genome Informatics, Graduate School of Medicine, The University of Tokyo, Japan
+  - **Seik Soon Khor (Charles)** — SCELSE, NTU
+  - **Yuko Kitano** — BioInformation Technology & Science Co. Ltd., (Bits), Japan
   - **Shailesh Kumar** — National Institute of Plant Genome Research, India
+  - **Charlie Lee** — Amazon Web Services (AWS)
+  - **Weibin Liu** — HGP2
+  - **Xiaoxi Liu** — Zhengzhou University
+  - **Tazro Ohta** — Chiba University
+  - **Francis Altoveros Tablizo** — University of the Philippines - Philippine Genome Center (UP-PGC), Philippines
+  - **Shoichiro Takahashi** — Trinet Corporation
+  - **Felix Vaura** — Department of Genome Informatics, Graduate School of Medicine, The University of Tokyo, Japan
+  - **Piyakrit Wongboonchai** — Genomic Medicine Centre, Department of Medical Sciences, Ministry of Public Health Thailand (GMC DMSC MOPH)
+  - **Shuhua Xu** — Fudan University
