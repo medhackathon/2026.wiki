@@ -13,7 +13,6 @@ See the full context here: https://medhackathon.github.io/2026/
     - Opening remarks from PRECISE (Dr. Max Lam, Chief Technology Officer, PRECISE)
     - Playback MHA 2025
     - Introducing MHA2026 Sponsor: Amazon Web Service (Dr. Charlie Lee, AWS)
-    - 
 - 14:00
   - Sequencing facility tour and welcome dinner (move by charter bus)
   - 14:30 Depart from the venue
