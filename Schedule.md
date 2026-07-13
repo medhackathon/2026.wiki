@@ -2,24 +2,23 @@ See the full context here: https://medhackathon.github.io/2026/
 
 ## Full event schedule
 
-Tentative schedule. We will update it as needed.
-
 ### Monday
 
-- Arrival in Singapore
-- Travel to the venue (see the logistics section below)
+- Morning: Arrival in Singapore
+  - Travel to the venue (see the logistics section below)
 - 12:00
   - Venue check-in and lunch
 - 13:00
   - Opening session
-    - Opening remarks from PRECISE
+    - Opening remarks from PRECISE (Dr. Max Lam, Chief Technology Officer, PRECISE)
     - Playback MHA 2025
-    - Guest talk (TBA)
+    - Introducing MHA2026 Sponsor: Amazon Web Service (Dr. Charlie Lee, AWS)
+    - 
 - 14:00
   - Sequencing facility tour and welcome dinner (move by charter bus)
   - 14:30 Depart from the venue
   - 17:00 Welcome dinner
-  - 19:00 Return to the venue
+  - 19:00 Return to the City center
 
 ### Tuesday
 
@@ -29,6 +28,8 @@ Tentative schedule. We will update it as needed.
   - Lunch
 - 13:30
   - Hacking and discussion
+- 17:00
+  - Room closes
 
 ### Wednesday
 
@@ -38,6 +39,8 @@ Tentative schedule. We will update it as needed.
   - Lunch
 - 13:30
   - Hacking and discussion
+- 17:00
+  - Room closes
 
 ### Thursday
 
@@ -47,6 +50,8 @@ Tentative schedule. We will update it as needed.
   - Lunch
 - 13:30
   - Hacking and discussion
+- 17:00
+  - Room closes
 
 ### Friday
 
