@@ -23,6 +23,8 @@ See the full context here: https://medhackathon.github.io/2026/
 
 - 9:00
   - Hackathon introduction and updates from biobanks
+- 10:00
+  - Introduction to the [Global Alliance for Genomics and Health (GA4GH)](https://www.ga4gh.org/) - Dr. Jeremy Adams (Senior Bioinformatician, GA4GH)
 - 12:30
   - Lunch
 - 13:30
