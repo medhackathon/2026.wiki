@@ -1,22 +1,46 @@
-  - **Ines Irene Atmosukarto** — Indonesia Ministry of Health
-  - **Mohammed Shafiul Mustak Banglapura** — Mangalore University, India
-  - **Dawn Chen** — Harvard University/USA, BioVault Project
-  - **Jakris Eu-ahsunthornwattana** — Mahidol University / Genomics Thailand, Thailand
-  - **Toyofumi Fujiwara** — National Institute of Genetics (NIG), Japan
-  - **Vasanthan Jayakumar** — Kitasato University, Japan
-  - **Mayumi Kamada** — Kitasato University
-  - **Toshiaki Katayama** — National Institute of Genetics (NIG), Japan
-  - **Yosuke Kawai** — National Institute of Genetics (NIG), Japan
-  - **Shuichi Kawashima** — National Institute of Genetics (NIG), Japan
-  - **Seik Soon Khor (Charles)** — SCELSE, NTU
-  - **Yuko Kitano** — BioInformation Technology & Science Co. Ltd., (Bits), Japan
-  - **Shailesh Kumar** — National Institute of Plant Genome Research, India
-  - **Charlie Lee** — Amazon Web Services (AWS)
-  - **Weibin Liu** — HGP2
-  - **Xiaoxi Liu** — Zhengzhou University
-  - **Tazro Ohta** — Chiba University
-  - **Francis Altoveros Tablizo** — University of the Philippines - Philippine Genome Center (UP-PGC), Philippines
-  - **Shoichiro Takahashi** — Trinet Corporation
-  - **Felix Vaura** — Department of Genome Informatics, Graduate School of Medicine, The University of Tokyo, Japan
-  - **Piyakrit Wongboonchai** — Genomic Medicine Centre, Department of Medical Sciences, Ministry of Public Health Thailand (GMC DMSC MOPH)
-  - **Shuhua Xu** — Fudan University
+- **Angela yee moon Wang** - Duke-NUS,SGH, Singapore
+- **Arun George Devasia** - Lee Kong Chian School of Medicine (LKC Med), Singapore
+- **Charlie Lee** - Amazon Web Services (AWS)
+- **David xiao liu** - cardiovascular metabolic disorder pragram, Duke-NUS medical, singapore
+- **Dawn Chen** - Harvard University/USA, BioVault Project
+- **Dayang Asyiqin** - LKC, Singapore
+- **Deepa Subramanian** - Genome Institute of Singapore
+- **Felix Vaura** - Department of Genome Informatics, Graduate School of Medicine, The University of Tokyo, Japan
+- **Francis Altoveros Tablizo** - University of the Philippines - Philippine Genome Center (UP-PGC), Philippines
+- **Guocai Xu** - National University of Singapore（NUS），Singapore
+- **INES IRENE ATMOSUKARTO** - INDONESIA MINISTRY OF HEALTH
+- **Isaac Lin** - LKCMedicine, NTU
+- **Jakris Eu-ahsunthornwattana** - Mahidol University / Genomics Thailand, Thailand
+- **Jiaen Lin** - Duke-NUS Medical School, Singapore
+- **JUSTIN JEYAKANI** - GIS, SINGAPORE
+- **Lakshmi Alagappan** - National Cancer Centre Singapore; Duke-NUS Medical School, Singapore
+- **Mayumi Kamada** - Kitasato University
+- **Mengyuan Pang** - Genome Institute of Singapore
+- **Min Hao Wong** - A*STAR Singapore Institute of Food and Biotechnology Innovation (A*STAR SIFBI)
+- **Mohammed Shafiul Mustak Banglapura** - Mangalore University, India
+- **Na Zhao** - NUS
+- **Nicolas Bertin** - Genome Research Informatics and Data Science (GRIDS) Platform, Genome Institute of Singapore (GIS) , Agency for Science Technology and Research (A*STAR), Singapore
+- **Ningxin GU** - MGI Tech Singapore PTE. LTD.
+- **Piyakrit Wongboonchai** - Genomic Medicine Centre, Department of Medical Sciences, Ministry of Public Health Thailand (GMC DMSC MOPH)
+- **Qingze Gu** - Lee Kong Chian School of Medicine, Nanyang Technological University (LKCMedicine) Singapore
+- **Rutharra Ghayadthri Manisekaran** - National cancer centre Singapore (NCCS), Singapore
+- **Seik Soon Khor (Charles)** - SCELSE, NTU
+- **Shailesh Kumar** - National Institute of Plant Genome Research, India
+- **Shoichiro Takahashi** - Trinet Corporation
+- **Shuhua Xu** - Fudan University
+- **Shuichi Kawashima** - National Institute of Genetics (NIG), Japan
+- **Soichi Ogishima** - Tohoku Medical Megabank organization (ToMMo), Tohoku University
+- **Stefania Noerman** - Singapore Institute of Food and Biotechnology Innovation (SIFBI), Singapore
+- **Tazro Ohta** - Chiba University
+- **Theresia Mina** - PRECISE, NTU Lee Kong Chian School of Medicine, Singapore
+- **Toshiaki Katayama** - National Institute of Genetics (NIG), Japan
+- **Toyofumi Fujiwara** - National Institute of Genetics (NIG), Japan
+- **Vasanthan Jayakumar** - Kitasato University, Japan
+- **WEIBIN LIU** - HGP2
+- **Wenjing Wang** - National University of Singapore, Singapore
+- **Xiaoxi Liu** - Zhengzhou University
+- **Yao Zhou** - Yao Zhou, SG, IDMxS, Japan
+- **Yosuke Kawai** - National Institute of Genetics (NIG), Japan
+- **Yotsawat Pomyen** - Chulabhorn Research Institute (CRI), Thailand
+- **Yuanyuan Ye** - Department of Pharmacy, National University of Singapore
+- **Yuko Kitano** - BioInformation Technology & Science Co. Ltd., (Bits), Japan
