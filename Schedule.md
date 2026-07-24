@@ -25,9 +25,21 @@ See the full context here: https://medhackathon.github.io/2026/
 ### Tuesday
 
 - 9:00
-  - Hackathon introduction and updates from biobanks
+  - Hackathon introduction
+- 9:15
+  - Introduction anad Updates from Asian national projects Pt.1
+    - Dr. Shuhua Xu (Asian Pangenome Consortium)
+    - Dr. Weibin Liu (HGP2)
+    - Dr. Jakris Eu-ahsunthornwattana (Genomics Thailand)
 - 10:00
   - Introduction to the [Global Alliance for Genomics and Health (GA4GH)](https://www.ga4gh.org/) - Dr. Jeremy Adams (Senior Bioinformatician, GA4GH)
+- 11:00
+  - Break
+- 11:30
+  - Introduction anad Updates from Asian national projects Pt.2
+    - Dr. Soichi Ogishima (ToMMo)
+    - Dr. Francis Altoveros Tablizo (Toward the population genomics initiative in Philippines)
+    - Dr. Ines Irene Atmosukarto (Biomedical and Genome Science Initiative in Indonesia)
 - 12:30
   - Lunch
 - 13:30
