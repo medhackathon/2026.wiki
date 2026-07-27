@@ -51,6 +51,8 @@ See the full context here: https://medhackathon.github.io/2026/
 
 - 9:00
   - Hacking and discussion
+- 9:30
+  - Talk session by a participant (15 min) - TBD
 - 12:30
   - Lunch
 - 13:30
