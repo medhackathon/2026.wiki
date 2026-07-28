@@ -44,7 +44,8 @@ See the full context here: https://medhackathon.github.io/2026/
 - 12:30
   - Lunch
 - 13:30
-  - Hacking and discussion
+  - Self-introduction
+  - Brainstorming session
 - 17:00
   - Room closes
 
@@ -54,6 +55,7 @@ See the full context here: https://medhackathon.github.io/2026/
   - Hacking and discussion
 - 9:30
   - Talk by Dr. Dawn Chen (15 min)
+  - Talk by Dr. MS Mustak (15 min)
 - 12:30
   - Lunch
 - 13:30
