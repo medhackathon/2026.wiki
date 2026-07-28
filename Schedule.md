@@ -40,6 +40,7 @@ See the full context here: https://medhackathon.github.io/2026/
     - Dr. Soichi Ogishima (ToMMo)
     - Dr. Francis Altoveros Tablizo (Toward the population genomics initiative in Philippines)
     - Dr. Ines Irene Atmosukarto (Biomedical and Genome Science Initiative in Indonesia)
+    - Dr. Hyun Seok Do (Korean Genome and Epidemiology Study)
 - 12:30
   - Lunch
 - 13:30
@@ -52,7 +53,7 @@ See the full context here: https://medhackathon.github.io/2026/
 - 9:00
   - Hacking and discussion
 - 9:30
-  - Talk session by a participant (15 min) - TBD
+  - Talk by Dr. Dawn Chen (15 min)
 - 12:30
   - Lunch
 - 13:30
