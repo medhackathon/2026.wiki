@@ -38,6 +38,7 @@ See the full context here: https://medhackathon.github.io/2026/
 - 11:30
   - Introduction anad Updates from Asian national projects Pt.2
     - Dr. Soichi Ogishima (ToMMo)
+      - Toshiaki Katayama (NIG/DBCLS) [NBDC human DB, JGA, and TogoVar: Public Genome Databases in Japan](https://docs.google.com/presentation/d/1cj9syz8fH3D0Ljdd7Cz0oFsxCiqK2V4mXTahn41ecno/edit?usp=sharing)
     - Dr. Francis Altoveros Tablizo (Toward the population genomics initiative in Philippines)
     - Dr. Ines Irene Atmosukarto (Biomedical and Genome Science Initiative in Indonesia)
     - Dr. Hyun Seok Do (Korean Genome and Epidemiology Study)
